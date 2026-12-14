@@ -1,8 +1,8 @@
-#include <stdio.h>
-#include <constants.h>
+#include <systemcall.h>
+
+extern void function1(void);
 
 void main(void) {
-	puts("Hello world!");
-
-	printf("%f\n", PI);
+	syscall(1, 0, "Hello\n", 6);
+	function1();
 }
